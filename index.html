@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ひだまり接骨院 | 東京都世田谷区経堂の接骨院</title>
+<meta name="description" content="東京都世田谷区経堂の接骨院。お年寄りからお子様まで家族で通える、地域密着の温かい接骨院です。経験豊富な国家資格者が丁寧に施術いたします。">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brand: {
+            50: '#eaf6f1',
+            100: '#d3ecdf',
+            500: '#2d8a6e',
+            600: '#246e58',
+            700: '#1c5544',
+          }
+        },
+        fontFamily: {
+          sans: ['"Noto Sans JP"', 'sans-serif'],
+        }
+      }
+    }
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: #1f2937;
+    line-height: 1.85;
+    letter-spacing: 0.025em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4 { letter-spacing: 0.04em; line-height: 1.5; }
+  h1 { line-height: 1.35; }
+  p { line-height: 1.9; }
+  .section-title-line::after {
+    content: ''; display: block; width: 64px; height: 4px;
+    background: #2d8a6e; margin: 28px auto 0; border-radius: 2px;
+  }
+  .section-eyebrow { letter-spacing: 0.25em; }
+  details summary::-webkit-details-marker { display: none; }
+</style>
+</head>
+<body class="bg-white">
+
+<!-- ヘッダー -->
+<header class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur shadow-sm z-50">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2">
+      <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-brand-500 text-white font-bold">桜</span>
+      <span class="font-bold text-lg text-gray-800">ひだまり接骨院</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-gray-700">
+      <a href="#symptoms" class="hover:text-brand-500">お悩み</a>
+      <a href="#reasons" class="hover:text-brand-500">選ばれる理由</a>
+      <a href="#flow" class="hover:text-brand-500">施術の流れ</a>
+      <a href="#price" class="hover:text-brand-500">料金</a>
+      <a href="#simulator" class="hover:text-brand-500">料金試算</a>
+      <a href="#voice" class="hover:text-brand-500">患者様の声</a>
+      <a href="#faq" class="hover:text-brand-500">FAQ</a>
+      <a href="#access" class="hover:text-brand-500">アクセス</a>
+    </nav>
+    <a href="#cta" class="hidden md:inline-flex items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-4 py-2 rounded-full text-sm font-bold">
+      無料相談
+    </a>
+  </div>
+</header>
+
+<!-- ヒーロー -->
+<section class="relative pt-28 pb-20 md:pt-36 md:pb-32 bg-gradient-to-br from-brand-50 via-white to-brand-50 overflow-hidden">
+  <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none" style="z-index:10">
+    <span style="font-size:clamp(5rem,18vw,14rem);font-weight:900;letter-spacing:0.15em;color:#2d8a6e;opacity:0.15;transform:rotate(-20deg);line-height:1;font-family:sans-serif;">SAMPLE</span>
+  </div>
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 lg:gap-16 items-center relative">
+    <div>
+      <span class="inline-block bg-brand-500 text-white text-xs md:text-sm font-bold px-4 py-1.5 rounded-full mb-6 tracking-wider">東京都世田谷区経堂・地域密着接骨院</span>
+      <h1 class="text-2xl sm:text-3xl md:text-3xl lg:text-4xl xl:text-5xl font-black text-gray-900 mb-8" style="line-height: 1.45; word-break: keep-all; overflow-wrap: break-word;">
+        <span class="inline-block">交通事故のつらい痛み、</span><br>
+        <span class="inline-block text-brand-500">我慢していませんか？</span>
+      </h1>
+      <p class="text-base md:text-lg text-gray-700 mb-8 leading-loose">
+        むちうち・首や腰の痛み・しびれ・頭痛など、放っておくと後遺症につながる可能性があります。<br class="hidden md:block">
+        当院は<strong class="text-brand-600">自賠責保険適用で自己負担0円</strong>。国家資格者が責任を持って施術いたします。
+      </p>
+      <ul class="space-y-3 mb-10 text-sm md:text-base">
+        <li class="flex items-center gap-3"><span class="text-brand-500 font-bold text-lg">✓</span> 自賠責保険適用で<strong>窓口負担0円</strong></li>
+        <li class="flex items-center gap-3"><span class="text-brand-500 font-bold text-lg">✓</span> 平日21時まで・土日も診療</li>
+        <li class="flex items-center gap-3"><span class="text-brand-500 font-bold text-lg">✓</span> 弁護士・損保対応のサポート完備</li>
+      </ul>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="#cta" class="inline-flex items-center justify-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-6 py-4 rounded-full font-bold shadow-lg shadow-brand-500/30 transition">
+          📩 無料相談はこちら
+        </a>
+        <a href="tel:0300000000" class="inline-flex items-center justify-center gap-2 bg-white border-2 border-brand-500 text-brand-600 hover:bg-brand-50 px-6 py-4 rounded-full font-bold transition">
+          📞 03-0000-0000
+        </a>
+      </div>
+    </div>
+    <div class="relative">
+      <img src="image/ヒーローセクション用.jpeg" alt="ひだまり接骨院のスタッフと院内" class="rounded-2xl shadow-2xl w-full aspect-[6/5] object-cover">
+      <div class="absolute -bottom-4 -left-4 bg-white rounded-xl shadow-xl p-4 hidden md:block">
+        <p class="text-xs text-gray-500">施術実績</p>
+        <p class="text-2xl font-black text-brand-500">10,000<span class="text-sm">件以上</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- こんな症状でお悩みの方へ -->
+<section id="symptoms" class="py-20 md:py-32 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-eyebrow text-brand-500 font-bold mb-4 text-sm">SYMPTOMS</p>
+      <h2 class="text-2xl md:text-4xl font-black text-gray-900 section-title-line">こんな症状でお悩みの方へ</h2>
+      <p class="mt-10 text-gray-600 leading-loose">交通事故後の症状は、時間が経ってから現れることもあります。<br class="hidden md:block">1つでも当てはまる方は、お早めにご相談ください。</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-7">
+      <div class="bg-brand-50 border-l-4 border-brand-500 px-6 py-6 rounded-lg flex items-start gap-4">
+        <span class="text-brand-500 text-xl font-black">✓</span>
+        <p class="font-bold text-gray-800">首や肩の痛み・違和感が続いている</p>
+      </div>
+      <div class="bg-brand-50 border-l-4 border-brand-500 px-6 py-6 rounded-lg flex items-start gap-4">
+        <span class="text-brand-500 text-xl font-black">✓</span>
+        <p class="font-bold text-gray-800">腰の痛み・しびれが取れない</p>
+      </div>
+      <div class="bg-brand-50 border-l-4 border-brand-500 px-6 py-6 rounded-lg flex items-start gap-4">
+        <span class="text-brand-500 text-xl font-black">✓</span>
+        <p class="font-bold text-gray-800">頭痛・めまい・吐き気が起きる</p>
+      </div>
+      <div class="bg-brand-50 border-l-4 border-brand-500 px-6 py-6 rounded-lg flex items-start gap-4">
+        <span class="text-brand-500 text-xl font-black">✓</span>
+        <p class="font-bold text-gray-800">手足のしびれ・違和感がある</p>
+      </div>
+      <div class="bg-brand-50 border-l-4 border-brand-500 px-6 py-6 rounded-lg flex items-start gap-4">
+        <span class="text-brand-500 text-xl font-black">✓</span>
+        <p class="font-bold text-gray-800">病院では「異常なし」と言われたが症状が続く</p>
+      </div>
+      <div class="bg-brand-50 border-l-4 border-brand-500 px-6 py-6 rounded-lg flex items-start gap-4">
+        <span class="text-brand-500 text-xl font-black">✓</span>
+        <p class="font-bold text-gray-800">保険手続きや慰謝料の相談をしたい</p>
+      </div>
+    </div>
+    <div class="mt-14 text-center bg-gray-50 rounded-2xl px-6 py-10 md:px-10 md:py-12">
+      <p class="text-lg md:text-xl font-bold text-gray-800 leading-loose">
+        放置すると<span class="text-red-500">後遺症</span>が残ることも。<br class="md:hidden">
+        早期の適切な施術が回復への近道です。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 当院が選ばれる5つの理由 -->
+<section id="reasons" class="py-20 md:py-32 bg-brand-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-eyebrow text-brand-500 font-bold mb-4 text-sm">REASONS</p>
+      <h2 class="text-2xl md:text-4xl font-black text-gray-900 section-title-line">当院が選ばれる5つの理由</h2>
+    </div>
+    <div class="mb-14 md:mb-16 rounded-3xl overflow-hidden shadow-xl relative">
+      <img src="image/当院が選ばれる5つの理由（イメージカット）.jpeg" alt="丁寧な施術の様子" class="w-full h-72 md:h-96 object-cover">
+      <div class="absolute inset-0 bg-gradient-to-r from-brand-700/75 via-brand-600/35 to-transparent flex items-center">
+        <div class="px-8 md:px-14 text-white max-w-md">
+          <p class="text-sm md:text-base font-bold mb-3 opacity-90 tracking-wider">国家資格者による</p>
+          <p class="text-2xl md:text-4xl font-black leading-snug">お一人おひとりに<br>寄り添う施術</p>
+        </div>
+      </div>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7 md:gap-8">
+      <div class="bg-white rounded-2xl p-8 md:p-9 shadow-md hover:shadow-xl transition">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 bg-brand-500 text-white rounded-full flex items-center justify-center text-base font-black flex-shrink-0">01</div>
+          <div class="text-3xl">💰</div>
+        </div>
+        <h3 class="text-lg md:text-xl font-black text-gray-900 mb-4 leading-snug">自賠責保険で自己負担0円</h3>
+        <p class="text-sm text-gray-600 leading-loose">交通事故の場合、自賠責保険適用で窓口負担は0円。慰謝料についてもしっかりサポートいたします。</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 md:p-9 shadow-md hover:shadow-xl transition">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 bg-brand-500 text-white rounded-full flex items-center justify-center text-base font-black flex-shrink-0">02</div>
+          <div class="text-3xl">🏥</div>
+        </div>
+        <h3 class="text-lg md:text-xl font-black text-gray-900 mb-4 leading-snug">国家資格者による安心の施術</h3>
+        <p class="text-sm text-gray-600 leading-loose">柔道整復師の国家資格を持ったスタッフが、お一人おひとりに合わせた施術プランをご提案します。</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 md:p-9 shadow-md hover:shadow-xl transition">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 bg-brand-500 text-white rounded-full flex items-center justify-center text-base font-black flex-shrink-0">03</div>
+          <div class="text-3xl">⚖️</div>
+        </div>
+        <h3 class="text-lg md:text-xl font-black text-gray-900 mb-4 leading-snug">弁護士・損保会社と連携</h3>
+        <p class="text-sm text-gray-600 leading-loose">提携弁護士のご紹介や、保険会社とのやり取りまでトータルでサポート。安心しておまかせください。</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 md:p-9 shadow-md hover:shadow-xl transition">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 bg-brand-500 text-white rounded-full flex items-center justify-center text-base font-black flex-shrink-0">04</div>
+          <div class="text-3xl">🕐</div>
+        </div>
+        <h3 class="text-lg md:text-xl font-black text-gray-900 mb-4 leading-snug">平日21時まで・土日も診療</h3>
+        <p class="text-sm text-gray-600 leading-loose">お仕事帰りでも通いやすい夜間診療と、土日祝の診療体制を整えております。</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 md:p-9 shadow-md hover:shadow-xl transition">
+        <div class="flex items-center gap-4 mb-6">
+          <div class="w-12 h-12 bg-brand-500 text-white rounded-full flex items-center justify-center text-base font-black flex-shrink-0">05</div>
+          <div class="text-3xl">🔄</div>
+        </div>
+        <h3 class="text-lg md:text-xl font-black text-gray-900 mb-4 leading-snug">転院・併院もOK</h3>
+        <p class="text-sm text-gray-600 leading-loose">現在通院中の整形外科・整骨院からの転院も可能。病院との併院もしっかりサポートします。</p>
+      </div>
+      <div class="bg-gradient-to-br from-brand-500 to-brand-700 text-white rounded-2xl p-8 md:p-9 shadow-md flex flex-col justify-center">
+        <h3 class="text-xl font-black mb-4 leading-snug">まずは無料相談から</h3>
+        <p class="text-sm mb-6 opacity-90 leading-loose">不安なこと、わからないことを<br>何でもお気軽にお問い合わせください。</p>
+        <a href="#cta" class="inline-flex items-center justify-center bg-white text-brand-600 hover:bg-brand-50 px-5 py-3.5 rounded-full font-bold text-sm">無料相談はこちら →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 施術の流れ -->
+<section id="flow" class="py-20 md:py-32 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-eyebrow text-brand-500 font-bold mb-4 text-sm">FLOW</p>
+      <h2 class="text-2xl md:text-4xl font-black text-gray-900 section-title-line">施術の流れ</h2>
+    </div>
+    <div class="grid md:grid-cols-5 gap-8 items-start">
+      <div class="md:col-span-2 md:sticky md:top-24">
+        <div class="rounded-2xl overflow-hidden shadow-xl">
+          <img src="image/施術の流れ（ステップ用）.jpeg" alt="丁寧なカウンセリング" class="w-full h-72 md:h-auto object-cover">
+        </div>
+        <div class="mt-4 bg-brand-50 rounded-xl p-4 border-l-4 border-brand-500">
+          <p class="text-sm font-bold text-brand-600 mb-1">丁寧なカウンセリング</p>
+          <p class="text-xs text-gray-600 leading-relaxed">不安なことや疑問点は何でもお気軽にご相談ください。お一人おひとりに合わせた最適なプランをご提案します。</p>
+        </div>
+      </div>
+      <div class="md:col-span-3 space-y-5 md:space-y-7">
+      <div class="flex flex-col md:flex-row gap-6 items-start bg-brand-50 rounded-2xl p-7 md:p-9">
+        <div class="flex-shrink-0 flex items-center gap-3">
+          <div class="w-16 h-16 bg-brand-500 text-white rounded-full flex flex-col items-center justify-center font-black">
+            <span class="text-xs">STEP</span>
+            <span class="text-xl leading-none">1</span>
+          </div>
+        </div>
+        <div class="flex-1">
+          <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-3 leading-snug">ご予約・お問い合わせ</h3>
+          <p class="text-gray-700 leading-loose">お電話またはWeb予約フォームより、ご都合の良い日時をご予約ください。交通事故案件は最優先でご案内します。</p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row gap-6 items-start bg-brand-50 rounded-2xl p-7 md:p-9">
+        <div class="flex-shrink-0 flex items-center gap-3">
+          <div class="w-16 h-16 bg-brand-500 text-white rounded-full flex flex-col items-center justify-center font-black">
+            <span class="text-xs">STEP</span>
+            <span class="text-xl leading-none">2</span>
+          </div>
+        </div>
+        <div class="flex-1">
+          <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-3 leading-snug">受付・問診票記入</h3>
+          <p class="text-gray-700 leading-loose">事故の状況や現在の症状について、専用の問診票にご記入いただきます。健康保険証と認印をご持参ください。</p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row gap-6 items-start bg-brand-50 rounded-2xl p-7 md:p-9">
+        <div class="flex-shrink-0 flex items-center gap-3">
+          <div class="w-16 h-16 bg-brand-500 text-white rounded-full flex flex-col items-center justify-center font-black">
+            <span class="text-xs">STEP</span>
+            <span class="text-xl leading-none">3</span>
+          </div>
+        </div>
+        <div class="flex-1">
+          <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-3 leading-snug">カウンセリング・検査</h3>
+          <p class="text-gray-700 leading-loose">国家資格者が丁寧にカウンセリングを行い、可動域・痛みの状態などを詳しく検査いたします。</p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row gap-6 items-start bg-brand-50 rounded-2xl p-7 md:p-9">
+        <div class="flex-shrink-0 flex items-center gap-3">
+          <div class="w-16 h-16 bg-brand-500 text-white rounded-full flex flex-col items-center justify-center font-black">
+            <span class="text-xs">STEP</span>
+            <span class="text-xl leading-none">4</span>
+          </div>
+        </div>
+        <div class="flex-1">
+          <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-3 leading-snug">施術・治療プランのご提案</h3>
+          <p class="text-gray-700 leading-loose">検査結果をもとに、お一人おひとりに最適な施術プランをご提案。手技療法・電気療法などを組み合わせて行います。</p>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row gap-6 items-start bg-gradient-to-br from-brand-500 to-brand-700 text-white rounded-2xl p-7 md:p-9">
+        <div class="flex-shrink-0 flex items-center gap-3">
+          <div class="w-16 h-16 bg-white text-brand-600 rounded-full flex flex-col items-center justify-center font-black">
+            <span class="text-xs">STEP</span>
+            <span class="text-xl leading-none">5</span>
+          </div>
+        </div>
+        <div class="flex-1">
+          <h3 class="text-xl md:text-2xl font-black mb-3 leading-snug">アフターケア・経過観察</h3>
+          <p class="leading-relaxed opacity-95">施術後の経過観察や日常生活でのアドバイス、保険会社対応のサポートまで、最後まで責任を持ってフォローします。</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 料金案内 -->
+<section id="price" class="py-20 md:py-32 bg-brand-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-eyebrow text-brand-500 font-bold mb-4 text-sm">PRICE</p>
+      <h2 class="text-2xl md:text-4xl font-black text-gray-900 section-title-line">料金案内</h2>
+    </div>
+
+    <!-- 自賠責 強調エリア -->
+    <div class="bg-gradient-to-br from-brand-500 to-brand-700 text-white rounded-3xl p-10 md:p-16 text-center shadow-2xl mb-12 relative overflow-hidden">
+      <div class="absolute top-5 right-5 bg-yellow-400 text-gray-900 text-xs font-black px-4 py-1.5 rounded-full tracking-wider">交通事故の方</div>
+      <p class="text-base md:text-lg mb-4 opacity-90 tracking-wider">自賠責保険適用で</p>
+      <p class="text-5xl md:text-7xl font-black mb-6 tracking-tight">自己負担<span class="text-yellow-300">0</span>円</p>
+      <p class="text-sm md:text-base opacity-90 max-w-2xl mx-auto leading-loose">
+        交通事故によるケガの治療費は、加害者側の自賠責保険から支払われるため、患者様の窓口負担はございません。<br>
+        ※過失割合などにより一部負担が発生する場合があります。詳しくはご相談ください。
+      </p>
+      <div class="mt-8 inline-flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm">
+        <span class="flex items-center gap-2">✓ 慰謝料も対応</span>
+        <span class="flex items-center gap-2">✓ 通院補償あり</span>
+        <span class="flex items-center gap-2">✓ 書類サポート</span>
+      </div>
+    </div>
+
+    <!-- 通常料金テーブル -->
+    <div class="bg-white rounded-2xl p-8 md:p-12 shadow-md">
+      <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-8 text-center">通常料金（保険適用外）</h3>
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-sm md:text-base">
+          <thead>
+            <tr class="bg-brand-500 text-white">
+              <th class="px-5 py-4 text-left font-bold tracking-wider">メニュー</th>
+              <th class="px-5 py-4 text-left font-bold tracking-wider">時間</th>
+              <th class="px-5 py-4 text-right font-bold tracking-wider">料金（税込）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-gray-200">
+              <td class="px-5 py-5 font-bold">初診カウンセリング</td>
+              <td class="px-5 py-5 text-gray-600">約30分</td>
+              <td class="px-5 py-5 text-right font-bold text-brand-600">¥2,200</td>
+            </tr>
+            <tr class="border-b border-gray-200 bg-gray-50">
+              <td class="px-5 py-5 font-bold">基本施術コース</td>
+              <td class="px-5 py-5 text-gray-600">約40分</td>
+              <td class="px-5 py-5 text-right font-bold text-brand-600">¥4,400</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <td class="px-5 py-5 font-bold">骨格矯正コース</td>
+              <td class="px-5 py-5 text-gray-600">約60分</td>
+              <td class="px-5 py-5 text-right font-bold text-brand-600">¥6,600</td>
+            </tr>
+            <tr class="border-b border-gray-200 bg-gray-50">
+              <td class="px-5 py-5 font-bold">むちうち集中ケア</td>
+              <td class="px-5 py-5 text-gray-600">約60分</td>
+              <td class="px-5 py-5 text-right font-bold text-brand-600">¥7,700</td>
+            </tr>
+            <tr>
+              <td class="px-5 py-5 font-bold">回数券（10回）</td>
+              <td class="px-5 py-5 text-gray-600">—</td>
+              <td class="px-5 py-5 text-right font-bold text-brand-600">¥38,500</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-gray-500 mt-6 leading-loose">※健康保険適用の場合は別途料金体系となります。詳しくはお問い合わせください。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 施術料金シミュレーター -->
+<section id="simulator" class="py-20 md:py-32 bg-white">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-eyebrow text-brand-500 font-bold mb-4 text-sm">SIMULATOR</p>
+      <h2 class="text-2xl md:text-4xl font-black text-gray-900 section-title-line">施術料金シミュレーター</h2>
+      <p class="mt-10 text-gray-600 leading-loose">症状や保険の種類を選ぶだけで料金の目安を自動計算します。<br class="hidden md:block">詳しくは無料相談にてご確認ください。</p>
+    </div>
+
+    <div class="bg-brand-50 rounded-3xl p-8 md:p-12 shadow-md">
+      <div class="space-y-10 mb-10">
+
+        <!-- STEP 1: 症状 -->
+        <div>
+          <p class="font-black text-gray-900 text-lg mb-5 flex items-center gap-3">
+            <span class="w-8 h-8 bg-brand-500 text-white rounded-full flex items-center justify-center text-sm font-black flex-shrink-0">1</span>
+            気になる症状 <span class="text-sm font-normal text-gray-500 ml-1">（複数選択可）</span>
+          </p>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <label class="sim-symptom flex items-center gap-3 bg-white rounded-xl px-4 py-4 cursor-pointer border-2 border-white shadow-sm hover:shadow-md transition select-none">
+              <input type="checkbox" name="symptom" value="neck" class="hidden">
+              <span class="sim-check w-5 h-5 rounded border-2 border-gray-300 flex items-center justify-center flex-shrink-0 transition-all">
+                <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <span class="text-sm font-bold text-gray-800">首の痛み</span>
+            </label>
+            <label class="sim-symptom flex items-center gap-3 bg-white rounded-xl px-4 py-4 cursor-pointer border-2 border-white shadow-sm hover:shadow-md transition select-none">
+              <input type="checkbox" name="symptom" value="lower" class="hidden">
+              <span class="sim-check w-5 h-5 rounded border-2 border-gray-300 flex items-center justify-center flex-shrink-0 transition-all">
+                <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <span class="text-sm font-bold text-gray-800">腰痛</span>
+            </label>
+            <label class="sim-symptom flex items-center gap-3 bg-white rounded-xl px-4 py-4 cursor-pointer border-2 border-white shadow-sm hover:shadow-md transition select-none">
+              <input type="checkbox" name="symptom" value="shoulder" class="hidden">
+              <span class="sim-check w-5 h-5 rounded border-2 border-gray-300 flex items-center justify-center flex-shrink-0 transition-all">
+                <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <span class="text-sm font-bold text-gray-800">肩こり</span>
+            </label>
+            <label class="sim-symptom flex items-center gap-3 bg-white rounded-xl px-4 py-4 cursor-pointer border-2 border-white shadow-sm hover:shadow-md transition select-none">
+              <input type="checkbox" name="symptom" value="headache" class="hidden">
+              <span class="sim-check w-5 h-5 rounded border-2 border-gray-300 flex items-center justify-center flex-shrink-0 transition-all">
+                <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <span class="text-sm font-bold text-gray-800">頭痛</span>
+            </label>
+            <label class="sim-symptom flex items-center gap-3 bg-white rounded-xl px-4 py-4 cursor-pointer border-2 border-white shadow-sm hover:shadow-md transition select-none">
+              <input type="checkbox" name="symptom" value="numb" class="hidden">
+              <span class="sim-check w-5 h-5 rounded border-2 border-gray-300 flex items-center justify-center flex-shrink-0 transition-all">
+                <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              </span>
+              <span class="text-sm font-bold text-gray-800">しびれ</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- STEP 2: 保険の種類 -->
+        <div>
+          <p class="font-black text-gray-900 text-lg mb-5 flex items-center gap-3">
+            <span class="w-8 h-8 bg-brand-500 text-white rounded-full flex items-center justify-center text-sm font-black flex-shrink-0">2</span>
+            保険の種類
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <label class="sim-ins flex items-center gap-3 bg-white rounded-xl px-4 py-4 cursor-pointer border-2 border-brand-500 shadow-sm transition select-none">
+              <input type="radio" name="insurance" value="jibaiseki" class="hidden" checked>
+              <span class="sim-ins-dot w-5 h-5 rounded-full border-2 border-brand-500 flex items-center justify-center flex-shrink-0 transition-all">
+                <span class="w-2.5 h-2.5 rounded-full bg-brand-500 transition-all"></span>
+              </span>
+              <div>
+                <span class="text-sm font-bold text-gray-800 block">自賠責保険</span>
+                <span class="text-xs text-brand-600 font-bold">自己負担0円</span>
+              </div>
+            </label>
+            <label class="sim-ins flex items-center gap-3 bg-white rounded-xl px-4 py-4 cursor-pointer border-2 border-white shadow-sm transition select-none">
+              <input type="radio" name="insurance" value="kenko" class="hidden">
+              <span class="sim-ins-dot w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0 transition-all">
+                <span class="w-2.5 h-2.5 rounded-full bg-transparent transition-all"></span>
+              </span>
+              <div>
+                <span class="text-sm font-bold text-gray-800 block">健康保険</span>
+                <span class="text-xs text-gray-500">3割負担</span>
+              </div>
+            </label>
+            <label class="sim-ins flex items-center gap-3 bg-white rounded-xl px-4 py-4 cursor-pointer border-2 border-white shadow-sm transition select-none">
+              <input type="radio" name="insurance" value="jifee" class="hidden">
+              <span class="sim-ins-dot w-5 h-5 rounded-full border-2 border-gray-300 flex items-center justify-center flex-shrink-0 transition-all">
+                <span class="w-2.5 h-2.5 rounded-full bg-transparent transition-all"></span>
+              </span>
+              <div>
+                <span class="text-sm font-bold text-gray-800 block">自費</span>
+                <span class="text-xs text-gray-500">全額自己負担</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- STEP 3: 通院頻度 -->
+        <div>
+          <p class="font-black text-gray-900 text-lg mb-5 flex items-center gap-3">
+            <span class="w-8 h-8 bg-brand-500 text-white rounded-full flex items-center justify-center text-sm font-black flex-shrink-0">3</span>
+            希望する通院頻度
+          </p>
+          <div class="grid grid-cols-3 gap-3">
+            <label class="sim-freq flex flex-col items-center gap-1 bg-white rounded-xl px-4 py-5 cursor-pointer border-2 border-brand-500 shadow-sm transition select-none text-center">
+              <input type="radio" name="frequency" value="1" class="hidden" checked>
+              <span class="sim-freq-num text-2xl font-black text-brand-500 transition-colors">週1</span>
+              <span class="text-xs text-gray-500">月4回</span>
+            </label>
+            <label class="sim-freq flex flex-col items-center gap-1 bg-white rounded-xl px-4 py-5 cursor-pointer border-2 border-white shadow-sm transition select-none text-center">
+              <input type="radio" name="frequency" value="2" class="hidden">
+              <span class="sim-freq-num text-2xl font-black text-gray-700 transition-colors">週2</span>
+              <span class="text-xs text-gray-500">月8回</span>
+            </label>
+            <label class="sim-freq flex flex-col items-center gap-1 bg-white rounded-xl px-4 py-5 cursor-pointer border-2 border-white shadow-sm transition select-none text-center">
+              <input type="radio" name="frequency" value="3" class="hidden">
+              <span class="sim-freq-num text-2xl font-black text-gray-700 transition-colors">週3</span>
+              <span class="text-xs text-gray-500">月12回</span>
+            </label>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 区切り線 -->
+      <div class="border-t-2 border-brand-200 mb-10"></div>
+
+      <!-- 結果エリア -->
+      <div>
+        <!-- 自賠責ゼロ円バナー -->
+        <div id="sim-zero-banner" class="bg-gradient-to-br from-brand-500 to-brand-700 text-white rounded-2xl p-8 text-center mb-6">
+          <p class="text-sm font-bold mb-2 opacity-90 tracking-wider">自賠責保険適用の場合</p>
+          <p class="text-4xl md:text-5xl font-black text-yellow-300 mb-3">自己負担 0円</p>
+          <p class="text-sm opacity-90">交通事故による治療費は加害者側の保険から支払われます</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4 mb-6">
+          <div class="bg-white rounded-2xl p-6 shadow-sm text-center">
+            <p class="text-xs text-gray-500 font-bold mb-2 tracking-wider">1回あたりの施術料金</p>
+            <p id="res-session" class="text-3xl md:text-4xl font-black text-brand-600">¥4,400</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 shadow-sm text-center">
+            <p class="text-xs text-gray-500 font-bold mb-2 tracking-wider">月間通院回数</p>
+            <p id="res-visits" class="text-3xl md:text-4xl font-black text-gray-800">4<span class="text-lg">回</span></p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 shadow-sm text-center">
+            <p class="text-xs text-gray-500 font-bold mb-2 tracking-wider">月額の目安金額</p>
+            <p id="res-monthly" class="text-3xl md:text-4xl font-black text-gray-800">¥17,600</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 shadow-sm text-center border-2 border-brand-500">
+            <p class="text-xs text-brand-600 font-bold mb-2 tracking-wider">月額の自己負担額（保険適用後）</p>
+            <p id="res-pocket" class="text-3xl md:text-4xl font-black text-brand-600">0円</p>
+          </div>
+        </div>
+
+        <p class="text-xs text-gray-500 text-center leading-loose">
+          ※表示金額はあくまで目安です。症状・施術内容により実際の料金は異なります。<br>
+          ※健康保険は一部施術に適用外となる場合があります。詳しくはご相談ください。
+        </p>
+
+        <div class="mt-10 text-center">
+          <a href="#cta" class="inline-flex items-center justify-center gap-2 bg-brand-500 hover:bg-brand-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg shadow-brand-500/30 transition">
+            📩 無料相談はこちら
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 患者様の声 -->
+<section id="voice" class="py-20 md:py-32 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-eyebrow text-brand-500 font-bold mb-4 text-sm">VOICE</p>
+      <h2 class="text-2xl md:text-4xl font-black text-gray-900 section-title-line">患者様の声</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-7 md:gap-8">
+      <div class="bg-brand-50 rounded-2xl p-8 md:p-9 shadow-sm">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://placehold.co/80x80/2d8a6e/ffffff?text=A.S&font=noto-sans-jp" alt="患者様" class="w-14 h-14 rounded-full">
+          <div>
+            <p class="font-bold text-gray-900">A.S様（30代女性）</p>
+            <p class="text-xs text-gray-500">むちうち / 東京都世田谷区</p>
+          </div>
+        </div>
+        <div class="text-yellow-400 mb-4 tracking-widest">★★★★★</div>
+        <h3 class="font-bold text-gray-900 mb-3 text-base leading-snug">頭痛とめまいが改善しました</h3>
+        <p class="text-sm text-gray-700 leading-loose">追突事故の後、ひどい頭痛とめまいに悩まされていましたが、こちらに通い始めて2ヶ月でかなり楽になりました。保険会社とのやり取りも丁寧にサポートしていただき感謝しています。</p>
+      </div>
+      <div class="bg-brand-50 rounded-2xl p-8 md:p-9 shadow-sm">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://placehold.co/80x80/2d8a6e/ffffff?text=K.T&font=noto-sans-jp" alt="患者様" class="w-14 h-14 rounded-full">
+          <div>
+            <p class="font-bold text-gray-900">K.T様（40代男性）</p>
+            <p class="text-xs text-gray-500">首・腰の痛み / 東京都世田谷区</p>
+          </div>
+        </div>
+        <div class="text-yellow-400 mb-4 tracking-widest">★★★★★</div>
+        <h3 class="font-bold text-gray-900 mb-3 text-base leading-snug">仕事帰りに通えて助かりました</h3>
+        <p class="text-sm text-gray-700 leading-loose">21時まで診療していただけるので、仕事帰りに無理なく通うことができました。スタッフさんも親切で、毎回安心して施術を受けられました。</p>
+      </div>
+      <div class="bg-brand-50 rounded-2xl p-8 md:p-9 shadow-sm">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://placehold.co/80x80/2d8a6e/ffffff?text=M.Y&font=noto-sans-jp" alt="患者様" class="w-14 h-14 rounded-full">
+          <div>
+            <p class="font-bold text-gray-900">M.Y様（50代女性）</p>
+            <p class="text-xs text-gray-500">手のしびれ / 東京都世田谷区</p>
+          </div>
+        </div>
+        <div class="text-yellow-400 mb-4 tracking-widest">★★★★★</div>
+        <h3 class="font-bold text-gray-900 mb-3 text-base leading-snug">病院では異常なしと言われていたのに</h3>
+        <p class="text-sm text-gray-700 leading-loose">整形外科では「異常なし」と言われましたが、手のしびれが続いていたので不安でした。こちらで丁寧に検査・施術していただき、今ではすっかり良くなりました。</p>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500 text-center mt-10">※効果には個人差があります。</p>
+  </div>
+</section>
+
+<!-- 院長挨拶 -->
+<section id="director" class="py-20 md:py-32 bg-gradient-to-br from-brand-50 via-white to-brand-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-eyebrow text-brand-500 font-bold mb-4 text-sm">GREETING</p>
+      <h2 class="text-2xl md:text-4xl font-black text-gray-900 section-title-line">院長挨拶</h2>
+    </div>
+    <div class="grid md:grid-cols-5 gap-10 md:gap-12 items-start bg-white rounded-3xl p-8 md:p-14 shadow-md">
+      <div class="md:col-span-2">
+        <img src="image/院長挨拶.jpeg" alt="ひだまり接骨院 院長 桜井健一" class="rounded-2xl w-full shadow-lg aspect-square object-cover">
+        <div class="mt-6 text-center">
+          <p class="text-sm text-gray-500 mb-1 tracking-wider">院長</p>
+          <p class="text-2xl font-black text-gray-900 mb-1">桜井 健一</p>
+          <p class="text-sm text-gray-600 tracking-widest">Sakurai Kenichi</p>
+        </div>
+      </div>
+      <div class="md:col-span-3">
+        <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-6 leading-relaxed">
+          「事故にあわれた方の、心と体の<span class="text-brand-500">回復に寄り添う</span>」<br>
+          それが私たちの使命です。
+        </h3>
+        <p class="text-gray-700 leading-loose mb-8">
+          はじめまして、ひだまり接骨院 院長の桜井健一です。私自身、過去に交通事故を経験し、その後遺症に長く苦しんだ経験があります。<br><br>
+          だからこそ、事故後の不安や痛みを抱える患者様のお気持ちが痛いほどわかります。<br>
+          「どこに相談すればいいかわからない」「保険のことが不安」——そんな声に一つひとつ丁寧にお応えし、痛みのない日常を取り戻すお手伝いをさせていただきます。
+        </p>
+        <div class="bg-brand-50 rounded-xl p-6 md:p-7 mb-5">
+          <p class="font-bold text-brand-600 mb-4 tracking-wider">■ 経歴</p>
+          <ul class="text-sm text-gray-700 space-y-2 leading-loose">
+            <li>・関西医療学園専門学校 柔道整復学科 卒業</li>
+            <li>・東京都内の整形外科クリニックにて臨床経験10年</li>
+            <li>・2018年 ひだまり接骨院 開業</li>
+            <li>・延べ施術実績 10,000件以上</li>
+          </ul>
+        </div>
+        <div class="bg-brand-50 rounded-xl p-6 md:p-7">
+          <p class="font-bold text-brand-600 mb-4 tracking-wider">■ 保有資格</p>
+          <ul class="text-sm text-gray-700 space-y-2 leading-loose">
+            <li>・柔道整復師（国家資格）</li>
+            <li>・JCCA認定 ベーシックインストラクター</li>
+            <li>・交通事故専門士</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- よくある質問 -->
+<section id="faq" class="py-20 md:py-32 bg-white">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-eyebrow text-brand-500 font-bold mb-4 text-sm">FAQ</p>
+      <h2 class="text-2xl md:text-4xl font-black text-gray-900 section-title-line">よくある質問</h2>
+    </div>
+    <div class="space-y-5">
+      <details class="group bg-brand-50 rounded-2xl p-7 md:p-8 cursor-pointer">
+        <summary class="flex items-start gap-4 font-bold text-gray-900 list-none">
+          <span class="flex-shrink-0 w-9 h-9 bg-brand-500 text-white rounded-full flex items-center justify-center text-sm">Q</span>
+          <span class="flex-1 pt-1.5 leading-relaxed">本当に自己負担0円で通えますか？</span>
+          <span class="flex-shrink-0 text-brand-500 group-open:rotate-180 transition pt-1.5">▼</span>
+        </summary>
+        <div class="mt-6 ml-13 text-gray-700 text-sm leading-loose" style="margin-left: 3.25rem;">
+          はい。交通事故によるケガの治療は、加害者側の自賠責保険から治療費が支払われるため、患者様の窓口負担は基本的に0円です。過失割合によっては一部負担が発生する場合がありますので、詳しくはご相談ください。
+        </div>
+      </details>
+      <details class="group bg-brand-50 rounded-2xl p-7 md:p-8 cursor-pointer">
+        <summary class="flex items-start gap-4 font-bold text-gray-900 list-none">
+          <span class="flex-shrink-0 w-9 h-9 bg-brand-500 text-white rounded-full flex items-center justify-center text-sm">Q</span>
+          <span class="flex-1 pt-1.5 leading-relaxed">病院に通院中ですが、転院・併院はできますか？</span>
+          <span class="flex-shrink-0 text-brand-500 group-open:rotate-180 transition pt-1.5">▼</span>
+        </summary>
+        <div class="mt-6 ml-13 text-gray-700 text-sm leading-loose" style="margin-left: 3.25rem;">
+          可能です。整形外科などの病院との併院も問題ありません。転院をご希望の場合や手続きについても丁寧にサポートいたしますので、お気軽にご相談ください。
+        </div>
+      </details>
+      <details class="group bg-brand-50 rounded-2xl p-7 md:p-8 cursor-pointer">
+        <summary class="flex items-start gap-4 font-bold text-gray-900 list-none">
+          <span class="flex-shrink-0 w-9 h-9 bg-brand-500 text-white rounded-full flex items-center justify-center text-sm">Q</span>
+          <span class="flex-1 pt-1.5 leading-relaxed">事故から時間が経っていますが、施術は受けられますか？</span>
+          <span class="flex-shrink-0 text-brand-500 group-open:rotate-180 transition pt-1.5">▼</span>
+        </summary>
+        <div class="mt-6 ml-13 text-gray-700 text-sm leading-loose" style="margin-left: 3.25rem;">
+          できる限り早めの来院をおすすめしますが、事故後しばらく経ってからの施術も可能です。ただし、自賠責保険の適用には事故と症状の因果関係が必要になりますので、まずは無料相談にてお気軽にお問い合わせください。
+        </div>
+      </details>
+      <details class="group bg-brand-50 rounded-2xl p-7 md:p-8 cursor-pointer">
+        <summary class="flex items-start gap-4 font-bold text-gray-900 list-none">
+          <span class="flex-shrink-0 w-9 h-9 bg-brand-500 text-white rounded-full flex items-center justify-center text-sm">Q</span>
+          <span class="flex-1 pt-1.5 leading-relaxed">予約は必要ですか？</span>
+          <span class="flex-shrink-0 text-brand-500 group-open:rotate-180 transition pt-1.5">▼</span>
+        </summary>
+        <div class="mt-6 ml-13 text-gray-700 text-sm leading-loose" style="margin-left: 3.25rem;">
+          ご予約優先制となっております。お待たせしないために、お電話またはWeb予約フォームからの事前予約をおすすめしております。当日のご予約も空きがあればお取りできます。
+        </div>
+      </details>
+      <details class="group bg-brand-50 rounded-2xl p-7 md:p-8 cursor-pointer">
+        <summary class="flex items-start gap-4 font-bold text-gray-900 list-none">
+          <span class="flex-shrink-0 w-9 h-9 bg-brand-500 text-white rounded-full flex items-center justify-center text-sm">Q</span>
+          <span class="flex-1 pt-1.5 leading-relaxed">慰謝料や保険会社とのやり取りもサポートしてもらえますか？</span>
+          <span class="flex-shrink-0 text-brand-500 group-open:rotate-180 transition pt-1.5">▼</span>
+        </summary>
+        <div class="mt-6 ml-13 text-gray-700 text-sm leading-loose" style="margin-left: 3.25rem;">
+          はい。慰謝料や通院補償の仕組み、保険会社・弁護士との連携についてもしっかりサポートいたします。提携弁護士のご紹介も可能ですので、安心してお任せください。
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- アクセス・診療時間 -->
+<section id="access" class="py-20 md:py-32 bg-brand-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 md:mb-20">
+      <p class="section-eyebrow text-brand-500 font-bold mb-4 text-sm">ACCESS</p>
+      <h2 class="text-2xl md:text-4xl font-black text-gray-900 section-title-line">アクセス・診療時間</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-8 md:gap-10">
+      <div class="space-y-6">
+        <div class="bg-white rounded-2xl shadow-md overflow-hidden">
+          <img src="image/院内風景・アクセス.jpeg" alt="ひだまり接骨院 院内風景" class="w-full h-60 md:h-72 object-cover">
+          <div class="p-6 md:p-7">
+            <p class="text-sm font-bold text-brand-600 mb-2 tracking-wider">清潔感のある院内</p>
+            <p class="text-xs text-gray-600 leading-loose">明るく開放的な空間で、リラックスして施術を受けていただけます。</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl shadow-md overflow-hidden">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.8048834849397!2d135.49623507586897!3d34.7024856808826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e6829d7c4b5b%3A0x5f47f8e7f4c2d6e0!2z5aSn6Ziq6aeF!5e0!3m2!1sja!2sjp!4v1700000000000!5m2!1sja!2sjp"
+            width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-md p-8 md:p-10">
+        <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-6 leading-snug">院情報</h3>
+        <table class="w-full text-sm mb-10">
+          <tbody>
+            <tr class="border-b border-gray-200">
+              <th class="text-left py-4 pr-4 font-bold text-brand-600 align-top w-28 tracking-wider">院名</th>
+              <td class="py-4 text-gray-700 leading-loose">ひだまり接骨院</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <th class="text-left py-4 pr-4 font-bold text-brand-600 align-top tracking-wider">住所</th>
+              <td class="py-4 text-gray-700 leading-loose">〒156-0052<br>東京都世田谷区経堂 4-22-15 経堂メディカルプラザ 101</td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <th class="text-left py-4 pr-4 font-bold text-brand-600 align-top tracking-wider">電話</th>
+              <td class="py-4 text-gray-700"><a href="tel:0300000000" class="text-brand-600 font-bold">03-0000-0000</a></td>
+            </tr>
+            <tr class="border-b border-gray-200">
+              <th class="text-left py-4 pr-4 font-bold text-brand-600 align-top tracking-wider">アクセス</th>
+              <td class="py-4 text-gray-700 leading-loose">小田急線 経堂駅 徒歩5分</td>
+            </tr>
+            <tr>
+              <th class="text-left py-4 pr-4 font-bold text-brand-600 align-top tracking-wider">駐車場</th>
+              <td class="py-4 text-gray-700 leading-loose">提携コインパーキングあり</td>
+            </tr>
+          </tbody>
+        </table>
+        <h3 class="text-xl md:text-2xl font-black text-gray-900 mb-6 leading-snug">診療時間</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm border-collapse">
+            <thead>
+              <tr class="bg-brand-500 text-white">
+                <th class="px-3 py-3.5">時間</th>
+                <th class="px-3 py-3.5">月</th>
+                <th class="px-3 py-3.5">火</th>
+                <th class="px-3 py-3.5">水</th>
+                <th class="px-3 py-3.5">木</th>
+                <th class="px-3 py-3.5">金</th>
+                <th class="px-3 py-3.5">土</th>
+                <th class="px-3 py-3.5">日</th>
+              </tr>
+            </thead>
+            <tbody class="text-center">
+              <tr class="border-b">
+                <td class="px-3 py-4 bg-gray-50 font-bold">9:00-13:00</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-gray-300">×</td>
+              </tr>
+              <tr>
+                <td class="px-3 py-4 bg-gray-50 font-bold">15:00-21:00</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-gray-300">×</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-brand-500 font-bold">●</td>
+                <td class="text-gray-300">×</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-gray-500 mt-5 leading-loose">※水曜午後・日曜定休 / 祝日は不定休</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 予約CTA -->
+<section id="cta" class="py-20 md:py-32 bg-gradient-to-br from-brand-500 to-brand-700 text-white">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <p class="section-eyebrow font-bold mb-5 opacity-90 text-sm">CONTACT</p>
+    <h2 class="text-3xl md:text-5xl font-black mb-6 leading-tight">
+      まずはお気軽に<br class="md:hidden">
+      ご相談ください
+    </h2>
+    <p class="text-base md:text-lg mb-14 opacity-90 leading-loose">
+      交通事故後の不安、痛み、保険のこと——<br>
+      すべて私たちにお任せください。<strong class="text-yellow-300">無料相談</strong>受付中です。
+    </p>
+    <div class="grid md:grid-cols-2 gap-5 md:gap-6 max-w-2xl mx-auto">
+      <a href="tel:0300000000" class="bg-white text-brand-600 hover:bg-gray-50 rounded-2xl p-8 shadow-xl transition group">
+        <p class="text-xs font-bold text-gray-500 mb-3 tracking-wider">お電話でのご予約</p>
+        <p class="text-3xl md:text-4xl font-black mb-3 group-hover:scale-105 transition">📞 03-0000-0000</p>
+        <p class="text-xs text-gray-600 leading-loose">受付：平日 9:00-21:00<br>土 9:00-18:00</p>
+      </a>
+      <a href="#" class="bg-yellow-400 hover:bg-yellow-300 text-gray-900 rounded-2xl p-8 shadow-xl transition group flex flex-col items-center justify-center">
+        <p class="text-xs font-bold mb-3 tracking-wider">24時間受付</p>
+        <p class="text-2xl md:text-3xl font-black mb-3 group-hover:scale-105 transition">📅 Web予約はこちら</p>
+        <p class="text-xs leading-loose">いつでも予約・お問い合わせ可能</p>
+      </a>
+    </div>
+    <p class="mt-10 text-sm opacity-80">※初診の方は事前のご予約をおすすめしております。</p>
+  </div>
+</section>
+
+<!-- フッター -->
+<footer class="bg-gray-900 text-gray-300 py-16 md:py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="grid md:grid-cols-3 gap-10 md:gap-12 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-brand-500 text-white font-bold">桜</span>
+          <span class="font-bold text-lg text-white">ひだまり接骨院</span>
+        </div>
+        <p class="text-sm leading-loose">東京都世田谷区経堂の地域密着接骨院。<br>お年寄りからお子様まで、家族で通える温かい接骨院。</p>
+      </div>
+      <div>
+        <p class="font-bold text-white mb-5 tracking-wider">所在地</p>
+        <p class="text-sm leading-loose">〒156-0052<br>東京都世田谷区経堂 4-22-15<br>経堂メディカルプラザ 101<br>TEL: 03-0000-0000</p>
+      </div>
+      <div>
+        <p class="font-bold text-white mb-5 tracking-wider">メニュー</p>
+        <ul class="text-sm space-y-3">
+          <li><a href="#symptoms" class="hover:text-brand-500">お悩み</a></li>
+          <li><a href="#reasons" class="hover:text-brand-500">選ばれる理由</a></li>
+          <li><a href="#price" class="hover:text-brand-500">料金</a></li>
+          <li><a href="#simulator" class="hover:text-brand-500">料金シミュレーター</a></li>
+          <li><a href="#faq" class="hover:text-brand-500">よくある質問</a></li>
+          <li><a href="#access" class="hover:text-brand-500">アクセス</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 pt-8 text-center text-xs text-gray-500 tracking-wider">
+      © 2026 ひだまり接骨院 All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- 固定下部CTA（モバイル） -->
+<div class="fixed bottom-0 left-0 right-0 md:hidden bg-white border-t border-gray-200 shadow-2xl z-40">
+  <div class="grid grid-cols-2 gap-0">
+    <a href="tel:0300000000" class="flex items-center justify-center gap-1 bg-brand-500 text-white py-3 font-bold text-sm">📞 電話予約</a>
+    <a href="#cta" class="flex items-center justify-center gap-1 bg-yellow-400 text-gray-900 py-3 font-bold text-sm">📅 Web予約</a>
+  </div>
+</div>
+
+
+<script>
+(function () {
+  var BASE_PRICE = 4400;
+  var EXTRA_PRICE = 550;
+  var INSURANCE_RATE = { jibaiseki: 0, kenko: 0.3, jifee: 1.0 };
+
+  function calcSessionFee(count) {
+    return BASE_PRICE + Math.max(count - 1, 0) * EXTRA_PRICE;
+  }
+
+  function calculate() {
+    var count = document.querySelectorAll('input[name="symptom"]:checked').length;
+    var insEl = document.querySelector('input[name="insurance"]:checked');
+    var freqEl = document.querySelector('input[name="frequency"]:checked');
+    var ins = insEl ? insEl.value : 'jibaiseki';
+    var freq = freqEl ? parseInt(freqEl.value) : 1;
+
+    var sessionFee = calcSessionFee(Math.max(count, 1));
+    var visits = freq * 4;
+    var monthly = sessionFee * visits;
+    var pocket = Math.round(monthly * INSURANCE_RATE[ins]);
+
+    document.getElementById('res-session').textContent = '¥' + sessionFee.toLocaleString();
+    document.getElementById('res-visits').innerHTML = visits + '<span class="text-lg">回</span>';
+    document.getElementById('res-monthly').textContent = '¥' + monthly.toLocaleString();
+
+    var banner = document.getElementById('sim-zero-banner');
+    var pocketEl = document.getElementById('res-pocket');
+    if (ins === 'jibaiseki') {
+      banner.style.display = '';
+      pocketEl.textContent = '0円';
+    } else {
+      banner.style.display = 'none';
+      pocketEl.textContent = '¥' + pocket.toLocaleString();
+    }
+  }
+
+  // Symptom checkboxes — use e.preventDefault() to own the toggle ourselves
+  document.querySelectorAll('.sim-symptom').forEach(function (label) {
+    label.addEventListener('click', function (e) {
+      e.preventDefault();
+      var cb = label.querySelector('input[type="checkbox"]');
+      var dot = label.querySelector('.sim-check');
+      cb.checked = !cb.checked;
+      if (cb.checked) {
+        label.classList.add('border-brand-500');
+        label.classList.remove('border-white');
+        dot.classList.add('bg-brand-500', 'border-brand-500');
+        dot.classList.remove('border-gray-300');
+      } else {
+        label.classList.remove('border-brand-500');
+        label.classList.add('border-white');
+        dot.classList.remove('bg-brand-500', 'border-brand-500');
+        dot.classList.add('border-gray-300');
+      }
+      calculate();
+    });
+  });
+
+  // Insurance radio
+  document.querySelectorAll('.sim-ins').forEach(function (label) {
+    label.addEventListener('click', function (e) {
+      e.preventDefault();
+      var radio = label.querySelector('input[type="radio"]');
+      radio.checked = true;
+      document.querySelectorAll('.sim-ins').forEach(function (l) {
+        var dot = l.querySelector('.sim-ins-dot');
+        var inner = dot.querySelector('span');
+        l.classList.remove('border-brand-500');
+        l.classList.add('border-white');
+        dot.classList.remove('border-brand-500');
+        dot.classList.add('border-gray-300');
+        inner.classList.remove('bg-brand-500');
+        inner.classList.add('bg-transparent');
+      });
+      var myDot = label.querySelector('.sim-ins-dot');
+      var myInner = myDot.querySelector('span');
+      label.classList.add('border-brand-500');
+      label.classList.remove('border-white');
+      myDot.classList.add('border-brand-500');
+      myDot.classList.remove('border-gray-300');
+      myInner.classList.add('bg-brand-500');
+      myInner.classList.remove('bg-transparent');
+      calculate();
+    });
+  });
+
+  // Frequency radio
+  document.querySelectorAll('.sim-freq').forEach(function (label) {
+    label.addEventListener('click', function (e) {
+      e.preventDefault();
+      var radio = label.querySelector('input[type="radio"]');
+      radio.checked = true;
+      document.querySelectorAll('.sim-freq').forEach(function (l) {
+        l.classList.remove('border-brand-500');
+        l.classList.add('border-white');
+        var num = l.querySelector('.sim-freq-num');
+        num.classList.remove('text-brand-500');
+        num.classList.add('text-gray-700');
+      });
+      label.classList.add('border-brand-500');
+      label.classList.remove('border-white');
+      var myNum = label.querySelector('.sim-freq-num');
+      myNum.classList.add('text-brand-500');
+      myNum.classList.remove('text-gray-700');
+      calculate();
+    });
+  });
+
+  calculate();
+})();
+</script>
+
+</body>
+</html>
